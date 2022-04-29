@@ -15,3 +15,20 @@
 * Logged in users can edit and delete their comment
 * Users can view comments on photos
 
+## Adding Photos to Albums
+* Logged-in users can add photos to an album
+* Logged-in users can edit or delete photos from an album
+* Logged-in users can delete an album
+* Users can view other users' albums
+
+## Search Bar
+* All users can search for specific photos based on a keyword
+
+
+Bonus:
+AWS Uploading
+Follows
+Likes
+Tags
+
+
